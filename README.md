@@ -3,7 +3,7 @@
 ## Orda Kiosk (клиентская программа)
 Устанавливается на каждый игровой ПК в клубе.
 
-[![Download Kiosk](https://img.shields.io/badge/Скачать-Orda_Kiosk_v0.1.0-blue?style=for-the-badge)](https://github.com/padash00/OrdaKiosk/releases/download/v0.1.0/Orda.Kiosk.Setup.0.1.0.exe)
+[![Download Kiosk](https://img.shields.io/badge/Скачать-Orda_Kiosk_v0.2.0-blue?style=for-the-badge)](https://github.com/padash00/OrdaKiosk/releases/download/v0.2.0/Orda.Kiosk.Setup.0.2.0.exe)
 
 ---
 
